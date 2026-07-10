@@ -3,119 +3,67 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Legowelt-style site</title>
+  <title>SMonokito</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <div class="wrap">
-    <header class="top">
+    <header class="top card">
       <div>
-        <div class="brand">Monokito</div>
-        <div class="tag">official-style homepage with hot mixes, software, sample packs, cyberzines, radioshows and more</div>
+        <div class="brand">Monokito-STYLE</div>
+        <div class="tag">sakura / music / samples / radioshows</div>
       </div>
-      <div class="tag">static html • github • netlify</div>
+      <div class="tag">simple static site</div>
     </header>
 
-    <nav class="nav">
+    <nav class="nav card">
       <a href="#news">News</a>
       <a href="#releases">Releases</a>
-      <a href="#software">Software</a>
-      <a href="#samples">Sample packs</a>
       <a href="#media">Media</a>
+      <a href="#software">Software</a>
       <a href="#about">About</a>
     </nav>
 
     <section class="hero card">
       <h1>Welcome</h1>
-      <p>
-        This is a simple old-school artist website template. It is made for static hosting, easy updates,
-        and room for music embeds, downloads, archive posts and visual content.
-      </p>
-      <p>
-        You can paste Bandcamp, Spotify and YouTube embed code directly into the blocks below.
-      </p>
+      <p>This is a simple site with a japanese sakura mood.</p>
+      <p>Replace this text with your own music, posts and embeds.</p>
     </section>
 
-    <div class="grid">
-      <main>
+    <main class="grid">
+      <div>
         <section id="news" class="card post">
-          <div class="meta">News / archive</div>
+          <div class="meta">News</div>
           <h2>Latest update</h2>
-          <p>
-            New sample pack, new mix, new software patch, or a short announcement goes here.
-          </p>
+          <p>Put a short news item here.</p>
         </section>
 
         <section id="releases" class="card post">
           <div class="meta">Release</div>
           <h2>Featured release</h2>
-          <p>
-            Put a short description of the album, EP or tape here.
-          </p>
-
-          <div class="embed">
-            <iframe
-              title="Bandcamp embed"
-              height="120"
-              src="https://bandcamp.com/EmbeddedPlayer/album=0/size=large/bgcol=ffffff/linkcol=0687f5/transparent=true/"
-              loading="lazy">
-            </iframe>
-          </div>
+          <p>Add a release description here.</p>
+          <div class="embed">Bandcamp embed here</div>
         </section>
 
         <section id="media" class="card post">
           <div class="meta">Media</div>
-          <h2>Embedded players</h2>
-
-          <div class="embed">
-            <iframe
-              title="Spotify embed"
-              style="border-radius:12px"
-              src="https://open.spotify.com/embed/track/0VjIjW4GlUZAMYd2vXMi3b"
-              height="152"
-              loading="lazy"
-              allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
-            </iframe>
-          </div>
-
-          <div class="embed">
-            <iframe
-              title="YouTube embed"
-              src="https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ"
-              height="360"
-              loading="lazy"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-              allowfullscreen>
-            </iframe>
-          </div>
+          <h2>Players</h2>
+          <div class="embed">Spotify embed here</div>
+          <div class="embed">YouTube embed here</div>
         </section>
-      </main>
+      </div>
 
       <aside>
         <section id="software" class="card">
           <h2>Software</h2>
-          <p>Link here to patches, tools, downloads, or small utilities.</p>
-          <a class="btn" href="#">Download</a>
+          <p>Downloads or tools.</p>
         </section>
-
-        <section id="samples" class="card mt">
-          <h2>Sample packs</h2>
-          <p>Put sample pack info, format, size and download links here.</p>
-          <a class="btn" href="#">Sample pack</a>
-        </section>
-
         <section id="about" class="card mt">
           <h2>About</h2>
-          <p>
-            Short bio, contact info and links to socials can go here.
-          </p>
+          <p>Short bio and links.</p>
         </section>
       </aside>
-    </div>
-
-    <footer class="footer">
-      Static site starter for Netlify.
-    </footer>
+    </main>
   </div>
 </body>
 </html>
