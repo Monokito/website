@@ -1,1 +1,121 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Legowelt-style site</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="top">
+      <div>
+        <div class="brand">LEGOWELT</div>
+        <div class="tag">official-style homepage with hot mixes, software, sample packs, cyberzines, radioshows and more</div>
+      </div>
+      <div class="tag">static html • github • netlify</div>
+    </header>
 
+    <nav class="nav">
+      <a href="#news">News</a>
+      <a href="#releases">Releases</a>
+      <a href="#software">Software</a>
+      <a href="#samples">Sample packs</a>
+      <a href="#media">Media</a>
+      <a href="#about">About</a>
+    </nav>
+
+    <section class="hero card">
+      <h1>Welcome</h1>
+      <p>
+        This is a simple old-school artist website template. It is made for static hosting, easy updates,
+        and room for music embeds, downloads, archive posts and visual content.
+      </p>
+      <p>
+        You can paste Bandcamp, Spotify and YouTube embed code directly into the blocks below.
+      </p>
+    </section>
+
+    <div class="grid">
+      <main>
+        <section id="news" class="card post">
+          <div class="meta">News / archive</div>
+          <h2>Latest update</h2>
+          <p>
+            New sample pack, new mix, new software patch, or a short announcement goes here.
+          </p>
+        </section>
+
+        <section id="releases" class="card post">
+          <div class="meta">Release</div>
+          <h2>Featured release</h2>
+          <p>
+            Put a short description of the album, EP or tape here.
+          </p>
+
+          <div class="embed">
+            <iframe
+              title="Bandcamp embed"
+              height="120"
+              src="https://bandcamp.com/EmbeddedPlayer/album=0/size=large/bgcol=ffffff/linkcol=0687f5/transparent=true/"
+              loading="lazy">
+            </iframe>
+          </div>
+        </section>
+
+        <section id="media" class="card post">
+          <div class="meta">Media</div>
+          <h2>Embedded players</h2>
+
+          <div class="embed">
+            <iframe
+              title="Spotify embed"
+              style="border-radius:12px"
+              src="https://open.spotify.com/embed/track/0VjIjW4GlUZAMYd2vXMi3b"
+              height="152"
+              loading="lazy"
+              allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
+            </iframe>
+          </div>
+
+          <div class="embed">
+            <iframe
+              title="YouTube embed"
+              src="https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ"
+              height="360"
+              loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen>
+            </iframe>
+          </div>
+        </section>
+      </main>
+
+      <aside>
+        <section id="software" class="card">
+          <h2>Software</h2>
+          <p>Link here to patches, tools, downloads, or small utilities.</p>
+          <a class="btn" href="#">Download</a>
+        </section>
+
+        <section id="samples" class="card mt">
+          <h2>Sample packs</h2>
+          <p>Put sample pack info, format, size and download links here.</p>
+          <a class="btn" href="#">Sample pack</a>
+        </section>
+
+        <section id="about" class="card mt">
+          <h2>About</h2>
+          <p>
+            Short bio, contact info and links to socials can go here.
+          </p>
+        </section>
+      </aside>
+    </div>
+
+    <footer class="footer">
+      Static site starter for Netlify.
+    </footer>
+  </div>
+</body>
+</html>
